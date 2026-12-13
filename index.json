@@ -103,14 +103,14 @@
         "ja": "マイン"
       },
       "description": {
-        "en": "Brick red, green and cream theme with a ready page layout.",
-        "ja": "赤レンガ色と緑のテーマです。ページレイアウトが付いています。"
+        "en": "Brick red, green and cream theme.",
+        "ja": "赤レンガ色と緑のテーマです。"
       },
       "kind": "theme",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "api": 1,
-      "url": "https://github.com/AnpTeam/navivi-addons/releases/download/mine-1.0.0/mine.nvv.addon",
-      "sha256": "9f8a5a1c2d914904f6850abab5085b5808d1264f063e06dca4f769b7b25db741"
+      "url": "https://github.com/AnpTeam/navivi-addons/releases/download/mine-1.0.1/mine.nvv.addon",
+      "sha256": "6b05cab505c2f9c78ee0aeda2c60dffa8744e74fc1f7b1024881817f05c9bff9"
     }
   ]
 }
