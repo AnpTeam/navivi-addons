@@ -91,10 +91,10 @@
         "ja": "放送テロップ風のテーマです。Noto Sans JPとページレイアウトが付いています。"
       },
       "kind": "theme",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "api": 1,
-      "url": "https://github.com/AnpTeam/navivi-addons/releases/download/kada-1.2.0/kada.nvv.addon",
-      "sha256": "0c080769b1a31dd2d46f07cb1761eb3b807af1ac2b32d5203b99db1aecd9addc"
+      "url": "https://github.com/AnpTeam/navivi-addons/releases/download/kada-1.2.1/kada.nvv.addon",
+      "sha256": "300ebffab6e87cd8af75ff7694ea97b089d3e25588c9d3a99175d2c4cd0d4e01"
     },
     {
       "id": "mine",
